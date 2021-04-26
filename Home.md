@@ -3,8 +3,10 @@
 
 <strong><ul>
 <li><a href = "https://github.com/SSIvanov19/fire-department-2021/wiki/About-Us">  About us </a> </li>
-<li><a href = "https://codingburgas-my.sharepoint.com/:w:/g/personal/shhristov19_codingburgas_bg/EXVZiNm62CRBiUadhiKN0HQBa9BGqjJM9VPR0HbS4notUw?e=JchDXE"> Documentation</a> </li>
-<li><a href = "https://codingburgas-my.sharepoint.com/:w:/g/personal/shhristov19_codingburgas_bg/EXVZiNm62CRBiUadhiKN0HQBa9BGqjJM9VPR0HbS4notUw?e=JchDXE"> Presentation</a> </li>
+<li><a href = "https://codingburgas-my.sharepoint.com/:w:/g/personal/ssivanov19_codingburgas_bg/EUGuPsevQ9NMuSeoroLK6jMBN-b7UeZFsMO_KY_B9xg1EQ?e=xEuDhm"> Documentation</a> </li>
+<li><a href = https://ssivanov19.github.io/fire-department-2021-documnetation/> JS Documentation</a> </li>
+<li><a href = "https://codingburgas-my.sharepoint.com/:x:/g/personal/kntaligadzhiev19_codingburgas_bg/EcpkbBmua9tEsJy9ixz0cv0BSa70jbMQqZ9aEXBKQBdPHg?e=uGMarC"> QA Documentation</a> </li>
+<li><a href = "https://codingburgas-my.sharepoint.com/:p:/g/personal/ssivanov19_codingburgas_bg/EcnS26cesNRApLYNauglkcEByoWYs6RJbLT88mUMOeL4Cg?e=eyw9c5"> Presentation</a> </li>
 <li><a href = "https://github.com/SSIvanov19/fire-department-2021#--installing-"> Installation </a> </li>
 </ul>
 </strong>
